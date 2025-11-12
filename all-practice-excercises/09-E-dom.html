@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>DOM excercise</title>         
+  </head>
+  <body>
+
+   <button onclick="showResult('heads')">heads</button>
+    <button onclick="showResult('tails')">tails</button> 
+    <p class="display-result"></p>  
+   
+
+    <input placeholder="Name" type="text" class="input-name" onkeydown= "forEntrWork(event)">
+
+    <button onclick="submitBtn()">Submit</button>
+    <p class="showResult"></p>  
+
+
+
+    <script>
+      function  forEntrWork(event) {
+        if (event.key === 'Enter') {
+          submitBtn();
+        }
+      }
+
+      function submitBtn () {
+        const name = document.querySelector('.input-name').value;
+
+        document.querySelector('.showResult').innerHTML = `Your Name is ${name}`
+      }
+
+
+      function showResult(choice) {
+        document.querySelector('.display-result')
+      .innerHTML = `You chose ${choice}`;
+      } 
+     
+
+    </script>
+
+  </body>
+</html>
+
+
+ 
+
+
+
